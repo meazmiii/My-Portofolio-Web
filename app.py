@@ -537,7 +537,7 @@ html_final = """
                 <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">CryptExc</h3>
                 <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Dashboard analisis pasar crypto dengan grafik TradingView interaktif dan pemantauan data market secara real-time.</p>
               </div>
-              <a href="https://github.com/meazmiii/My-Portofolio-Web/tree/main/projects/cryptexc" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">View Project ↗</a>
+              <a href="https://meazmiii.github.io/cryptexc/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Live Demo ↗</a>
             </div>
           </div>
         </div>
