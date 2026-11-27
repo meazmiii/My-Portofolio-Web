@@ -486,129 +486,58 @@ html_final = """
               >
             </div>
 
-            <div
-              class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]"
-            >
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
               <div>
-                <span
-                  class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]"
-                  >Personal Project</span
-                >
-                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">
-                  SoloLevelUp
-                </h3>
-                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">
-                  Aplikasi latihan harian bergaya dark-fantasy dengan quest,
-                  XP, streak, dan progres rank.
-                </p>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Personal Project</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">SoloLevelUp</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Aplikasi latihan harian bergaya dark-fantasy dengan quest, XP, streak, dan progres rank.</p>
               </div>
-              <a
-                href="https://meazmiii.github.io/sololevelup/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1"
-                >Open Website ↗</a
-              >
+              <a href="https://meazmiii.github.io/sololevelup/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Open Website ↗</a>
             </div>
 
-            <div
-              class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]"
-            >
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
               <div>
-                <span
-                  class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]"
-                  >Portfolio Builder</span
-                >
-                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">
-                  PortoSite
-                </h3>
-                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">
-                  Buat website portofolio sendiri tanpa coding dengan editor
-                  dan preview langsung.
-                </p>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Portfolio Builder</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">PortoSite</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Buat website portofolio sendiri tanpa coding dengan editor dan preview langsung.</p>
               </div>
-              <a
-                href="https://meazmiii.github.io/portosite/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1"
-                >Open Website ↗</a
-              >
+              <a href="https://meazmiii.github.io/portosite/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Open Website ↗</a>
             </div>
 
-            <div
-              class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]"
-            >
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
               <div>
-                <span
-                  class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]"
-                  >Personal Project</span
-                >
-                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">
-                  Ritme
-                </h3>
-                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">
-                  Jurnal cutting yang praktis: checklist makanan, atur porsi,
-                  pantau kalori dan protein, serta bisa dipasang di HP.
-                </p>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Personal Project</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">Ritme</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Jurnal cutting yang praktis: checklist makanan, atur porsi, pantau kalori dan protein, serta bisa dipasang di HP.</p>
               </div>
-              <a
-                href="https://meazmiii.github.io/ritme-cutting/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1"
-                >Open Website ↗</a
-              >
+              <a href="https://meazmiii.github.io/ritme-cutting/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Open Website ↗</a>
             </div>
 
-            <div
-              class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]"
-            >
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
               <div>
-                <span
-                  class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]"
-                  >Language Learning</span
-                >
-                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">
-                  Korean Hangul Learning
-                </h3>
-                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">
-                  Belajar Hangul dan kosakata Korea bertahap dengan audio
-                  interaktif, latihan, dan progres belajar.
-                </p>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Language Learning</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">Korean Hangul Learning</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Belajar Hangul dan kosakata Korea bertahap dengan audio interaktif, latihan, dan progres belajar.</p>
               </div>
-              <a
-                href="https://meazmiii.github.io/korean-hangul-learning-by-azmi-aziz/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1"
-                >Open Website ↗</a
-              >
+              <a href="https://meazmiii.github.io/korean-hangul-learning-by-azmi-aziz/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Open Website ↗</a>
             </div>
 
-            <div
-              class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]"
-            >
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
               <div>
-                <span
-                  class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]"
-                  >Language Learning</span
-                >
-                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">
-                  Japanese Nihongo Learning
-                </h3>
-                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">
-                  Belajar Hiragana, Katakana, kosakata dasar, dan pola kalimat
-                  Jepang dengan latihan interaktif.
-                </p>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Language Learning</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">Japanese Nihongo Learning</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Belajar Hiragana, Katakana, kosakata dasar, dan pola kalimat Jepang dengan latihan interaktif.</p>
               </div>
-              <a
-                href="https://meazmiii.github.io/japanese-nihongo-learning-by-azmi-aziz/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1"
-                >Open Website ↗</a
-              >
+              <a href="https://meazmiii.github.io/japanese-nihongo-learning-by-azmi-aziz/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">Open Website ↗</a>
+            </div>
+
+            <div class="project-item bento-card p-8 rounded-[40px] flex flex-col justify-between min-h-[320px]">
+              <div>
+                <span class="text-[10px] text-[#82e637] font-bold uppercase tracking-[0.3em]">Crypto Market Analysis</span>
+                <h3 class="text-2xl font-bold mt-4 uppercase italic text-white">CryptExc</h3>
+                <p class="text-gray-500 text-xs mt-3 leading-relaxed italic">Dashboard analisis pasar crypto dengan grafik TradingView interaktif dan pemantauan data market secara real-time.</p>
+              </div>
+              <a href="https://github.com/meazmiii/My-Portofolio-Web/tree/main/projects/cryptexc" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold uppercase text-[#82e637] border-b border-[#82e637]/30 self-start pb-1">View Project ↗</a>
             </div>
           </div>
         </div>
